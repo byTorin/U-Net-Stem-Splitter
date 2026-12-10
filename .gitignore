@@ -1,0 +1,19 @@
+# Datasets and Processed Data
+musdb18/
+processed_data/
+separated/
+*.mp3
+*.mp4
+*.wav
+
+# Environment
+stem_env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code & IDE settings
+.vscode/
+.idea/
