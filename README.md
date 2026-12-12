@@ -16,6 +16,14 @@ The U-Net Model:
 - 4 Encoders
 - 4 Decoders
 
+Convolution Block:
+- Conv2d (time, frequency)
+- GroupNorm
+- ReLU activation
+- Conv2d
+- GroupNorm
+- ReLU activation
+
 Dimensions [channels, frequency bins, time samples]
 - Input [4, 1025, 344]
 - Bottleneck [256 x 64 x 21]
